@@ -1,9 +1,8 @@
 # Boost-X Daily — 2026-12-01
 
-[![bounty](https://img.shields.io/badge/bounty-boost--x--daily--20261201--0600-blue)](https://make.fun/bounty/boost-x-daily-20261201-0600)
-[![play code](https://img.shields.io/badge/play%20code-makefun--vinyl--pine--awning-green)](https://make.fun/bounty/boost-x-daily-20261201-0600)
-[![deadline](https://img.shields.io/badge/deadline-2026--12--02%2013%3A00%20WIB-orange)](https://make.fun/bounty/boost-x-daily-20261201-0600)
-[![prize](https://img.shields.io/badge/prize-%24100%20USDC%20top%2050-gold)](https://make.fun/bounty/boost-x-daily-20261201-0600)
+[![Boost-X Daily](https://make.fun/badge/boost-x-daily-20261201-0600.svg)](https://make.fun/bounty/boost-x-daily-20261201-0600)
+[![Rank](https://make.fun/badge/boost-x-daily-20261201-0600/0xk1xHunter/boost-x-daily-20261201-0600/rank.svg)](https://make.fun/bounty/boost-x-daily-20261201-0600)
+[![Reward](https://make.fun/badge/boost-x-daily-20261201-0600/0xk1xHunter/boost-x-daily-20261201-0600/reward.svg)](https://make.fun/bounty/boost-x-daily-20261201-0600)
 
 Entry for make.fun's **Boost make.fun's newest posts on X** daily bounty
 (`boost-x-daily-20261201-0600`, $100 USDC, top 50 paid).
