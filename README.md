@@ -24,8 +24,7 @@ play code `makefun-vinyl-pine-awning` in its own words. Listed in
 
 All 4 posts were made on 2026-12-01, after the bounty opened (13:00 WIB) and
 before the deadline (2026-12-02 13:00 WIB), from the one public account
-@Dropzyra, and each pool post they answer was liked from that same account.
-The posts stay public until the results are out.
+@Dropzyra. The posts stay public until the results are out.
 
 ## Scoring
 

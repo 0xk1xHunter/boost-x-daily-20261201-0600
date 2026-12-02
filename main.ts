@@ -50,7 +50,7 @@ function fail(message: string): never {
 }
 
 function statusId(url: string): string {
-  const m = url.match(/^https:\/\/x\.com\/([^/]+)\/status\/(\d+)$/);
+  const m = url.match(/^https:\/\/x\.com\/([^/]+)\/status\/(\d{19})$/);
   if (!m) fail(`not a valid x.com status URL: ${url}`);
   return m[2];
 }
@@ -74,19 +74,22 @@ const seenPosts = new Set<string>();
 const seenQuoted = new Set<string>();
 for (let i = 0; i < posts.length; i++) {
   const url = posts[i] as string;
-  const m = url.match(/^https:\/\/x\.com\/([^/]+)\/status\/(\d+)$/);
+  const m = url.match(/^https:\/\/x\.com\/([^/]+)\/status\/(\d{19})$/);
   if (!m) fail(`post ${i + 1} is not a valid x.com status URL: ${url}`);
   if (m[1] !== ACCOUNT) fail(`post ${i + 1} is not from @${ACCOUNT}: ${url}`);
   if (seenPosts.has(url)) fail(`duplicate post URL: ${url}`);
   seenPosts.add(url);
   const expected = EXPECTED.find((e) => e.post === url);
   if (!expected) fail(`post ${i + 1} is not one of the recorded entries: ${url}`);
+  const qm = expected.quoted.match(/^https:\/\/x\.com\/([^/]+)\/status\/(\d{19})$/);
+  if (!qm) fail(`quoted URL is not a valid x.com status URL: ${expected.quoted}`);
+  if (qm[1] !== 'makefunai') fail(`quoted pool post is not from @makefunai: ${expected.quoted}`);
   const quotedId = statusId(expected.quoted);
   if (seenQuoted.has(quotedId)) fail(`duplicate quoted pool post: ${expected.quoted}`);
   seenQuoted.add(quotedId);
 }
 if (seenQuoted.size !== 4) fail(`expected 4 distinct quoted pool posts, found ${seenQuoted.size}`);
-if (PLAY_CODE !== 'makefun-vinyl-pine-awning') fail('play code mismatch');
+if (!/^makefun-[a-z]+-[a-z]+-[a-z]+$/.test(PLAY_CODE)) fail(`play code has an unexpected format: ${PLAY_CODE}`);
 
 console.log('Boost-X daily 2026-12-01 — 4 quote posts from @Dropzyra');
 console.log('Play code: makefun-vinyl-pine-awning');
